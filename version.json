@@ -1,10 +1,10 @@
 {
-  "version": "2.3.0",
+  "version": "2.3.1",
   "published_at": "2026-12-29",
-  "asset_name": "Script_GB_Update_v2.3.0.zip",
-  "download_url": "https://github.com/EduardoFernandes-GB/Script-GB/releases/download/v2.3.0/Script_GB_Update_v2.3.0.zip",
-  "sha256": "26d8b4134bf47e9ebd91cabfbb2ef355c0a72edbfa197506ae08d6beee71e7bd",
-  "size_bytes": 59512901,
+  "asset_name": "Script_GB_Update_v2.3.1.zip",
+  "download_url": "https://github.com/EduardoFernandes-GB/Script-GB/releases/download/v2.3.1/Script_GB_Update_v2.3.1.zip",
+  "sha256": "f2ee3fe6af6d060b89456b76ff303a38d97e63847fa3f98c1b518e79e516c6a8",
+  "size_bytes": 59513821,
   "releases_url": "https://github.com/EduardoFernandes-GB/Script-GB/releases",
-  "notes": "=== Script GB 2.3.0 ===\n- Auto-Updater Portátil Corporativo Zero-Admin (core/version.py, core/updater.py, launcher_stub.py): atualização assistida voltada à versão compilada (.exe) integrada ao repositório oficial https://github.com/EduardoFernandes-GB/Script-GB. Utiliza o repositório de certificados nativo do Windows (compatível com proxy/TLS corporativo), bloqueio anti-HTML, verificação estrita de integridade SHA-256 e rotação atômica de subpastas (current\\ / previous\\ / temp\\) via lançador raiz 'Script GB.exe' sem self-overwrite e sem extração --onefile em %TEMP%.\n- Interface de Atualizações e Rollback em 1 Clique (ui/workspace_pages.py, ui/app_window.py): nova sub-aba 'Configurações > Atualizações' + aviso discreto no Dashboard e atalho no menu 'Ajuda?', com barra de progresso, exibição de notas da versão, contingência 'Atualizar via .zip local...' e botão 'Voltar para versão anterior (Rollback)'. Macros (.4pk), backups, variáveis e configurações permanecem blindados na raiz portátil.\n- Pipeline de Build e Documentação (compilar_portable.py, README.md): gera automaticamente a pasta portátil em duas camadas (Script GB.exe + current\\ScriptGB_App.exe), os pacotes Script_GB_Update_v2.3.0.zip e Script_GB_Portatil_Completo_v2.3.0.zip, o arquivo version.json já preenchido com hash SHA-256 e inclui README.md completo."
+  "notes": "=== Script GB 2.3.1 ===\n- Atualização do ícone do aplicativo (icone.png) e regeneração do .ico no build portátil.\n- Configurações > Atualizações: cartão 'Canal Oficial de Atualização (Zero-Admin)' exibido apenas em modo desenvolvimento (.py), oculto na versão .exe.\n- Empacotamento portátil (compilar_portable.py): README.md excluído da pasta final em .exe."
 }
