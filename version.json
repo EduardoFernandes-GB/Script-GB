@@ -1,10 +1,10 @@
 {
-  "version": "2.3.1",
+  "version": "2.3.2",
   "published_at": "2026-12-29",
-  "asset_name": "Script_GB_Update_v2.3.1.zip",
-  "download_url": "https://github.com/EduardoFernandes-GB/Script-GB/releases/download/v2.3.1/Script_GB_Update_v2.3.1.zip",
-  "sha256": "f2ee3fe6af6d060b89456b76ff303a38d97e63847fa3f98c1b518e79e516c6a8",
-  "size_bytes": 59513821,
+  "asset_name": "Script_GB_Update_v2.3.2.zip",
+  "download_url": "https://github.com/EduardoFernandes-GB/Script-GB/releases/download/v2.3.2/Script_GB_Update_v2.3.2.zip",
+  "sha256": "14d16a4b5f01ec95a5e4cab86dbecf29e757a102638ac583e79c76264282c78b",
+  "size_bytes": 59994080,
   "releases_url": "https://github.com/EduardoFernandes-GB/Script-GB/releases",
-  "notes": "=== Script GB 2.3.1 ===\n- Atualização do ícone do aplicativo (icone.png) e regeneração do .ico no build portátil.\n- Configurações > Atualizações: cartão 'Canal Oficial de Atualização (Zero-Admin)' exibido apenas em modo desenvolvimento (.py), oculto na versão .exe.\n- Empacotamento portátil (compilar_portable.py): README.md excluído da pasta final em .exe."
+  "notes": "=== Script GB 2.3.2 ===\n- Correção crítica no disparo do atualizador no Windows (core/updater.py, ui/app_window.py): removida a combinação incompatível de flags Win32 (CREATE_NO_WINDOW | DETACHED_PROCESS) que gerava WinError 87 ao clicar em 'Sim' e impedia o fechamento do app e a chamada ao 'Script GB.exe --apply-update'. Adicionada limpeza das variáveis internas do bootloader PyInstaller (_MEI* / _PYI*) e encerramento garantido do processo para liberar as DLLs de 'current\\'.\n- Auto-promoção de staging pendente e fallback contra pasta aberta (launcher_stub.py): abrir 'Script GB.exe' normalmente agora detecta e aplica automaticamente qualquer atualização já validada em 'temp\\staging\\', além de incluir fallback por cópia caso o Windows Explorer esteja aberto na pasta durante a troca.\n- Ícone oficial atualizado (icone.png + ui/icons.py): novo ícone azul embutido diretamente na raiz do projeto e priorizado em 'current\\'."
 }
